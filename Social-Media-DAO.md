@@ -7,3 +7,5 @@ Social Media DAO is a Decentralized Autonomous Organizations which has the purpo
 * Busy
 * D.Tube
 * Bit.Tube
+
+For now, you can collaborate and communicate about Social Media DAO on this wiki or [on Reddit](http://socialdao.reddit.com). More options will be added later. 
