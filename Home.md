@@ -9,3 +9,5 @@ You can collaborate here on GitHub or on Reddit.
 Social DAO Bounties:
 
 [MediaWiki Steemit Integration on Gitcoin](https://gitcoin.co/issue/SocialDAO/MediaWikiSteemit/1/1116)
+
+[CryptoNectar Social Media DAO](https://cryptonectar.org/)
