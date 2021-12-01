@@ -2,6 +2,7 @@ Social Media DAO is a Decentralized Autonomous Organizations which has the purpo
 
 * Memo.cash
 * Member.cash
+* Noise.cash
 * Hive
 * Bitchute
 * Odysee
